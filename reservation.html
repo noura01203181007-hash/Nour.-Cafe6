@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>reservation.html - Code View</title>
+</head>
+<body style="font-family:monospace;padding:16px;background:#fff;color:#000;">
+<pre style="white-space:pre-wrap;word-wrap:break-word;">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;Book a table online at Aura Café for study sessions, meetings, or casual hangouts.&quot;&gt;
+  &lt;title&gt;Aura Café | Reservation&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;css/style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;nav class=&quot;navbar&quot;&gt;
+      &lt;a href=&quot;index.html&quot; class=&quot;logo&quot;&gt;Aura Café&lt;/a&gt;
+      &lt;button id=&quot;menu-toggle&quot; aria-label=&quot;Toggle Menu&quot;&gt;☰&lt;/button&gt;
+      &lt;ul class=&quot;nav-links&quot; id=&quot;nav-links&quot;&gt;
+        &lt;li&gt;&lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;menu.html&quot;&gt;Menu&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;about.html&quot;&gt;About&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;reservation.html&quot; class=&quot;active&quot;&gt;Reservation&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;contact.html&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;button id=&quot;theme-toggle&quot;&gt;🌙 Dark Mode&lt;/button&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+
+  &lt;main class=&quot;container&quot;&gt;
+    &lt;h1&gt;Reserve a Table&lt;/h1&gt;
+    &lt;p&gt;Fill out the form below to book your spot at Aura Café.&lt;/p&gt;
+
+    &lt;form id=&quot;booking-form&quot; class=&quot;card&quot; style=&quot;max-width: 500px; margin-top: 1.5rem;&quot; novalidate&gt;
+      &lt;div class=&quot;form-group&quot;&gt;
+        &lt;label for=&quot;name&quot;&gt;Full Name *&lt;/label&gt;
+        &lt;input type=&quot;text&quot; id=&quot;name&quot; placeholder=&quot;Enter your full name&quot;&gt;
+        &lt;span class=&quot;error-msg&quot; id=&quot;name-error&quot;&gt;&lt;/span&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;form-group&quot;&gt;
+        &lt;label for=&quot;email&quot;&gt;Email Address *&lt;/label&gt;
+        &lt;input type=&quot;email&quot; id=&quot;email&quot; placeholder=&quot;example@email.com&quot;&gt;
+        &lt;span class=&quot;error-msg&quot; id=&quot;email-error&quot;&gt;&lt;/span&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;form-group&quot;&gt;
+        &lt;label for=&quot;guests&quot;&gt;Number of Guests *&lt;/label&gt;
+        &lt;input type=&quot;number&quot; id=&quot;guests&quot; min=&quot;1&quot; max=&quot;10&quot; placeholder=&quot;2&quot;&gt;
+        &lt;span class=&quot;error-msg&quot; id=&quot;guests-error&quot;&gt;&lt;/span&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;form-group&quot;&gt;
+        &lt;label for=&quot;date&quot;&gt;Preferred Date&lt;/label&gt;
+        &lt;input type=&quot;date&quot; id=&quot;date&quot;&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;form-group&quot;&gt;
+        &lt;label for=&quot;notes&quot;&gt;Special Requests (Optional)&lt;/label&gt;
+        &lt;input type=&quot;text&quot; id=&quot;notes&quot; placeholder=&quot;e.g., Window seat, near power outlet&quot;&gt;
+      &lt;/div&gt;
+
+      &lt;button type=&quot;submit&quot; style=&quot;padding: 0.7rem 1.5rem; background: var(--primary-color); color: #fff; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;&quot;&gt;
+        Confirm Reservation
+      &lt;/button&gt;
+
+      &lt;p class=&quot;success-msg&quot; id=&quot;form-success&quot;&gt;&lt;/p&gt;
+    &lt;/form&gt;
+  &lt;/main&gt;
+
+  &lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2026 Aura Café. All rights reserved.&lt;/p&gt;
+  &lt;/footer&gt;
+
+  &lt;script src=&quot;js/script.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>
